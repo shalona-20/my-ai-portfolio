@@ -1,6 +1,6 @@
-# Prompt 01: <short title>
+# Prompt 02:constratints
 
-**Task:** what I wanted the AI to do
+**Task:** Text summarizing
 
 ## Weak prompt (before)
 ```
@@ -29,7 +29,7 @@ FORMAT / AUDIENCE / TONE:
 | Copilot | after |  |  |  |  |
 
 ## Failure observed
-
+before the prompt engineering .it include lot of technical jargands
 ## Change made
 
 ## Result after change
